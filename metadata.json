@@ -1,0 +1,5 @@
+{
+  "name": "ProsePolisher AI",
+  "description": "An intelligent document proofreader that corrects spelling and grammar in Word and PDF files, generating a polished downloadable copy.",
+  "requestFramePermissions": []
+}
